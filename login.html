@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login - HealthSecure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <a class="logo" href="register.html" data-animated="true"><img src="images/logo.svg" alt="HealthSecure"></a>
+      <div>
+        <div class="brand">HealthSecure Portal</div>
+        <div class="small">Sign in to continue</div>
+      </div>
+    </header>
+
+    <div class="progress" aria-hidden="true">
+      <div class="step"></div><div class="step active"></div><div class="step"></div><div class="step"></div><div class="step"></div><div class="step"></div>
+    </div>
+
+    <div class="content">
+      <div class="card">
+        <h2>Welcome back</h2>
+        <form id="loginForm" novalidate>
+          <label for="login_email">Email</label>
+          <input id="login_email" type="email" placeholder="you@example.com" required>
+
+          <label for="login_password">Password</label>
+          <input id="login_password" type="password" placeholder="Password" required>
+
+          <div class="actions">
+            <button class="btn primary" type="submit">Sign in</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="step-nav">
+      <a class="btn prev-btn" href="register.html" data-animated="true">← Back</a>
+      <a class="btn next-btn" href="plans.html" data-animated="true">Next →</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
